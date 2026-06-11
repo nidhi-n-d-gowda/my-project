@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Appointment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🏥 MyDoctor</div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="appointment.html">Book Appointment</a>
+        <a href="history.html">History</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<div class="appointment-container">
+
+    <div class="appointment-card">
+
+<!--  -->        <h2>Book Your Appointment</h2>
+
+        <input type="text"
+               id="patient"
+               placeholder="Patient Name">
+
+        <input type="date"
+               id="date">
+
+        <select id="doctor">
+            <option value="">Select Doctor</option>
+            <option>Dr. Sharma - Cardiologist</option>
+            <option>Dr. Reddy - Dermatologist</option>
+            <option>Dr. Mehta - Neurologist</option>
+            <option>Dr. Priya Sharma - General Physician</option>
+        </select>
+
+        <button onclick="bookAppointment()">
+            Confirm Appointment
+        </button>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init("aB0HZedHvRFTmiwZM");
+</script>
+
+<script src="script.js"></script>
+<button onclick="testEmail()">Test Email</button>
+
+</body>
+</html>

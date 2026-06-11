@@ -1,0 +1,185 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#4eefb1;
+}
+
+header{
+background:#4eefb1;
+color:rgb(156, 111, 223);
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+}
+
+nav a{
+color:rgb(10, 3, 3);
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:#4eefb1(231, 152, 152);
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+color:#0e0101;
+}
+
+.doctor-section{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:50px 10px;
+}
+
+.doctor-card{
+background:rgb(219, 120, 120);
+width:280px;
+border-radius:50px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0, 0, 0, 0.804);
+text-align:center;
+padding-bottom:40px;
+}
+
+.doctor-card img{
+width: 40%;
+height:180px;
+object-fit:cover;
+}
+
+.doctor-card h3{
+margin-top:10px;
+}
+
+.doctor-card p{
+color:#0e0a0a;
+margin:10px 0;
+}
+
+button{
+background:#000000;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#d90a0a;
+}
+
+.login-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-card{
+background:rgb(238, 157, 157);
+padding:40px;
+width:400px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+.login-card h1{
+color:#0f3c6f;
+margin-bottom:20px;
+}
+
+.login-card p{
+margin-bottom:20px;
+}
+
+input,select{
+width:90%;
+padding:11px;
+margin-top:15px;
+border:1px solid #010101;
+border-radius:20px;
+}
+
+.demo{
+margin-top:20px;
+color:#040202;
+font-size:14px;
+}
+
+.appointment-container,
+.history-container{
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:50px 20px;
+}
+
+.appointment-card{
+background:rgb(240, 156, 156);
+padding:30px;
+width:450px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.appointment-card h2{
+margin-bottom:20px;
+}
+
+.history-card{
+background:rgb(255, 255, 255);
+width:500px;
+padding:20px;
+margin-top:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+.history-card{
+background:rgb(46, 173, 180);
+padding:15px;
+margin-top:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(86, 179, 196, 0.1);
+}
+table{
+width:2%;
+margin:auto;
+font-size:12px;
+border-collapse:collapse;
+}
+
+th,td{
+padding:5px;
+text-align:center;
+border:1px solid #000000;
+}
+
+th{
+background:#df6666;
+color:rgb(2, 2, 2);
+}
